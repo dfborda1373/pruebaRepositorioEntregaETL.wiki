@@ -12,7 +12,6 @@
 
 [1. Actulizacion Analisis](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/1.-Nueva-Version-Analisis-Entregados-Previamente)
 
-** Carlos
 
 [2. Nuevo Anlaisis Propuesto](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/2.-Nuevo-Analisis-Propuesto-con-DImension-que-incluya-historia)
 
