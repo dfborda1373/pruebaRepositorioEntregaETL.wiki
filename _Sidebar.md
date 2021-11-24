@@ -16,7 +16,6 @@
 
 [2. Nuevo Anlaisis Propuesto](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/2.-Nuevo-Analisis-Propuesto-con-DImension-que-incluya-historia)
 
-** Federico
 
 [3. Evaluacion Pares](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/3.-Evaluaci%C3%B3n-de-pares)
 
