@@ -11,3 +11,11 @@
 [2. Nuevo Anlaisis Propuesto](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/2.-Nuevo-Analisis-Propuesto-con-DImension-que-incluya-historia)
 
 [3. Evaluacion Pares](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/3.-Evaluaci%C3%B3n-de-pares)
+
+### Detalle de los requerimientos analíticos seleccionados
+
+[Entregable 1](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable-1.-Documentaci%C3%B3n-de-los-requerimientos-anal%C3%ADticos-o-an%C3%A1lisis:)
+
+[Entregable 2](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable2.-Mockups-asociados-a-los-an%C3%A1lisis-propuestos.-Recuerden-que-los-mockups-son-ejemplos-de-la-visualizaci%C3%B3n-propuesta-para-los-an%C3%A1lisis.)
+
+[Entregable 3](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable-3.-Avance-de-la-implementaci%C3%B3n)
