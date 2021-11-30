@@ -1,1 +1,8 @@
-La documentación de dos análisis (requerimientos analíticos) a proponer, utilizando la matriz de requerimientos de negocio. En la documentación deben incluir adicionalmente, el rol del tomador de decisión, las decisiones o acciones que puede tomar este actor con la información brindada en el análisis implementado y los impactos/beneficios que imaginan puede traer el análisis para la organización o rol identificado. Estos análisis deben incluir el uso de las nuevas fuentes de datos dadas por Infraestructura Visible.
+En el siguiente LINK se encuentra el documento de la parte 1 en el cual se muestra:
+
+1. La matriz de requerimientos de negocio
+2. Rol del tomador de decision
+3. Decisiones o Acciones que puede tomar este actor
+4. Impactos/beneficios que imaginan
+
+[DOCUMENTO REQUERIMIENTO ANALITICO](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/issues/10#issue-1067760310)
