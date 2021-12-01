@@ -35,6 +35,7 @@ Los campos de interés presentes en los datos externos se describen a continuaci
 
 'AÑO', Año en que se realizan los vuelos 
 - Se tienen 9 valores únicos, presentados en la tabla anterior, así como la cantidad de datos con los que cuenta cada archivo, distribuidos de la siguiente manera.
+
 ![Años](https://user-images.githubusercontent.com/93018336/144177714-526eaf52-7948-42a6-83d9-0ea2feb1b62b.png)
 
 'MES', Mes en que se realizan los vuelos
@@ -67,6 +68,7 @@ Los campos de interés presentes en los datos externos se describen a continuaci
 'Ciudad Origen', Ciudad donde se ubica el aeropuertos de origen
 
 - Se tienen 532 registros únicos distribuidos de la siguiente forma
+
 ![Ciudad Origen](https://user-images.githubusercontent.com/93018336/144177054-0fbba249-9093-4326-8b7e-9247d88f1156.png)
 - 518 filas faltantes
 
@@ -75,6 +77,7 @@ Los campos de interés presentes en los datos externos se describen a continuaci
 
 'Pais Origen', País donde se ubica el aeropuertos de origen
 - Se tienen 77 registros únicos distribuidos de la siguiente forma, siendo la moda Colombia
+
 ![Pais Origen](https://user-images.githubusercontent.com/93018336/144177342-506c0c23-3442-4d83-acb1-328f9295d4e6.png)
 - 518 registros faltantes
 
