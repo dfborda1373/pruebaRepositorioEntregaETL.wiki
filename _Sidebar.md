@@ -18,7 +18,7 @@
 
 [Entregable 2](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Int.-Entregable-2)
 
-[Entregable 3](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable-3.-Avance-de-la-implementaci%C3%B3n)
+[Entregable 3](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Int.-Entregable-3)
 
 ### Semana 7. Detalle de los requerimientos analíticos seleccionados
 
