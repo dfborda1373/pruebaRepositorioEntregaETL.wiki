@@ -50,7 +50,7 @@ Finalmente aca se encuentran estadisticos de las tablas:
 
 Aeropuertos historia
 
-[imagen1](https://user-images.githubusercontent.com/92444727/144176438-fc0e8a9a-0b2a-4096-8374-75a568603b58.png)
+![imagen1](https://user-images.githubusercontent.com/92444727/144176438-fc0e8a9a-0b2a-4096-8374-75a568603b58.png)
 
 Tabla de hecho vuelos
 
@@ -62,4 +62,4 @@ Tipo trafico
 
 Tipo Vuelo
 
-[dimension fecha](https://user-images.githubusercontent.com/92444727/144176858-6c5c35c8-6d97-4b10-bdf2-f76e37e25834.png)
+![dimension fecha](https://user-images.githubusercontent.com/92444727/144176858-6c5c35c8-6d97-4b10-bdf2-f76e37e25834.png)
