@@ -10,7 +10,8 @@
 
 Con respecto a este análisis, se pueden realizar varias inferencias de acuerdo a los aeropuertos de Colombia que tienen un mayor tráfico de pasajeros y de carga a destinos internacionales. Con esto se pueden realizar verificaciones acerca de los destinos internacionales favoritos, las rutas más importantes y la evolución del tráfico a lo largo de los años. Con estos análisis, los tomadores de decisiones podrían verificar y optimizar las rutas con mayor afluencia de destinos extranjeros para determinar y mejorar la oferta de los servicios y también, proponer rutas sin escalas u otros servicios similares.
 
-A continuación se puede encontrar el tablero de control: [Tablero de control](https://app.powerbi.com/view?r=eyJrIjoiOWFhZDJjOWQtMGNjNy00YThkLWE4NDYtOGYxZGUxZWY4Z[…]6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9)
+A continuación se puede encontrar el tablero de control:
+[Tablero de Control](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/blob/main/Tablero%20de%20Control%20-%20Fuentes%20Externas.pbix)
 
 
 **Parte2. La publicación de la documentación correspondiente al análisis, se debe realizar en el padlet "Propuestas de proyecto Grupo X": (recuerde que debe utilizar el padlet del grupo asignado al estudiante que publica, al principio del curso como valor X). Imagen que evidencie la publicación en el padlet.**
