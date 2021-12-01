@@ -53,10 +53,13 @@ Aeropuertos historia
 [imagen1](https://user-images.githubusercontent.com/92444727/144176438-fc0e8a9a-0b2a-4096-8374-75a568603b58.png)
 
 Tabla de hecho vuelos
+
 ![imagen2](https://user-images.githubusercontent.com/92444727/144176602-24689b1c-df97-4cf5-8772-c1a9e6b6c352.png)
 
 Tipo trafico
+
 ![imagen3](https://user-images.githubusercontent.com/92444727/144176771-a03ed0c6-3353-4839-9eed-eb1e5aeb066a.png)
 
 Tipo Vuelo
+
 [dimension fecha](https://user-images.githubusercontent.com/92444727/144176858-6c5c35c8-6d97-4b10-bdf2-f76e37e25834.png)
