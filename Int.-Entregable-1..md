@@ -34,24 +34,81 @@ Los campos de interés presentes en los datos externos se describen a continuaci
 
 
 'AÑO', Año en que se realizan los vuelos 
-
+- Se tienen 9 valores únicos, presentados en la tabla anterior, así como la cantidad de datos con los que cuenta cada archivo, distribuidos de la siguiente manera.
+![Años](https://user-images.githubusercontent.com/93018336/144177714-526eaf52-7948-42a6-83d9-0ea2feb1b62b.png)
 
 'MES', Mes en que se realizan los vuelos
+- Se tienen 12 valores únicos, correspondientes a cada uno de los meses del año
+. Los vuelos se distribuyen a través de estos de la siguiente forma
+
+![Meses](https://user-images.githubusercontent.com/93018336/144177882-a8962339-49e0-4793-8076-6ff4016e799c.png)
+
 
 'Sigla Empresa' : Sigla de la empresa que realiza el vuelo
 'Nombre Empresa', Nombre de la empresa que realiza los vuelos
 
-'Origen' Sigla de idetificación del eropuerto de origen
-'Ciudad Origen', Ciudad donde se ubica el aeropuertos de origen
-'Pais Origen', País donde se ubica el aeropuertos de origen
+- Se tienen 197 registros únicos distribuidos de la siguiente forma
+
+![Empresa](https://user-images.githubusercontent.com/93018336/144175921-4e9b3634-963f-4e47-a0f0-776e647faf0d.png)
+
+- 1 registros faltantes
+
 
 'Destino' Sigla de identificación del aeropuertos de destino
+
+'Origen' Sigla de idetificación del eropuerto de origen
+
+- Se tienen 1013 registros únicos de Origen
+- Se tiene 1 único registro faltante
+
+
 'Ciudad Destino', Ciudad donde se ubica el aeropuerto de destino
+
+'Ciudad Origen', Ciudad donde se ubica el aeropuertos de origen
+
+- Se tienen 532 registros únicos distribuidos de la siguiente forma
+![Ciudad Origen](https://user-images.githubusercontent.com/93018336/144177054-0fbba249-9093-4326-8b7e-9247d88f1156.png)
+- 518 filas faltantes
+
+
 'Pais Destino', País donde se ubica el aeropuerto de destino
+
+'Pais Origen', País donde se ubica el aeropuertos de origen
+- Se tienen 77 registros únicos distribuidos de la siguiente forma, siendo la moda Colombia
+![Pais Origen](https://user-images.githubusercontent.com/93018336/144177342-506c0c23-3442-4d83-acb1-328f9295d4e6.png)
+- 518 registros faltantes
+
+
+'Tipo Vuelo', Indica el tipo de vuelo al cual se refiere
+- Se tienen 4 categorías posibles
+-- C: Chárter
+-- R: Regular
+-- T: Taxi 
+-- A: Adicionales
+- Los datos se distribuyen de la siguiente forma
+
+![Tipo Vuelo](https://user-images.githubusercontent.com/93018336/144178537-78abc6bf-89fc-4357-9c8e-1e24ce7cb896.png)
+
+
+'Trafico' Indica el tipo de tráfico al cual se refiere 
+- Se tienen 3 categorías posibles (I: Internacional, N: Nacional o E: Externo),
+- Los datos se distribuyen en las categorias de la siguiente forma
+![Tráfico](https://user-images.githubusercontent.com/93018336/144178756-06ee7543-dc1c-4853-9c87-8ee12080c346.png)
 
 'Vuelos', Cantidad de vuelos realizados
 'Sillas', total de sillas ofrecidas, es decir, disponibilidad de pasajeros
 'Carga Ofrecida Kg', sumatoria de carga en KG ofrecidos en los vuelos
 'Pasajeros A Bordo', Pasajeros transportados en los vuelos
-'Tipo Vuelo', Tipo de vuelo I: Internacional N: Nacional E: Extranjero
 'Carga a Bordo Kg', Carga total transportada
+
+A continuación se presentan los datos de perfilamiento para las variables numéricas mencionadas
+
+![Numericos](https://user-images.githubusercontent.com/93018336/144179929-91aa3ac7-55f4-44df-bc87-8e47ca974c0b.png)
+
+
+
+Adicionalmente se realiza un análisis de registros faltantes, duplicados, e incosnsistentes en la sección de perfilamiento de los datos, información disponible en el proceso de ETL
+
+Los hallazgos relevantes se resumen en la siguiente imagen
+
+![Limpieza](https://user-images.githubusercontent.com/93018336/144180270-fff4b908-20a9-425b-8c6a-6159a3d526b0.png)
