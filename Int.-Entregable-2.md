@@ -62,4 +62,8 @@ Tipo trafico
 
 Tipo Vuelo
 
+[tipo_vuelo](https://user-images.githubusercontent.com/92444727/144177718-1041383e-5eaf-4405-bd94-781b3612c280.png)
+
+Fecha
+
 ![dimension fecha](https://user-images.githubusercontent.com/92444727/144176858-6c5c35c8-6d97-4b10-bdf2-f76e37e25834.png)
