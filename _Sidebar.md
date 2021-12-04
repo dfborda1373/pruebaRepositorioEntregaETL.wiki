@@ -27,3 +27,5 @@
 [Entregable 2](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable2.-Mockups-asociados-a-los-an%C3%A1lisis-propuestos.-Recuerden-que-los-mockups-son-ejemplos-de-la-visualizaci%C3%B3n-propuesta-para-los-an%C3%A1lisis.)
 
 [Entregable 3](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable-3.-Avance-de-la-implementaci%C3%B3n)
+
+### Semana 8. Terminación del proyecto, exposición y premiación del proyecto final
