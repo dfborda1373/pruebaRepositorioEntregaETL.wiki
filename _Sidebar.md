@@ -33,3 +33,5 @@
 [Entregable 1](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable-1.-Diagrama-definitivo-de-los-modelos-multidimensionales-utilizados-en-el-proyecto-y-descripci%C3%B3n-con-la-justificaci%C3%B3n-de-los-%C3%BAltimos-ajustes-realizados.)
 
 [Entregable 2](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable-2.-Tres-nuevos-an%C3%A1lisis-propuestos)
+
+[Entregable 3](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable-3.-Diagrama-de-arquitectura-de-componentes-del-proyecto)
