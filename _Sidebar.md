@@ -29,3 +29,5 @@
 [Entregable 3](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable-3.-Avance-de-la-implementaci%C3%B3n)
 
 ### Semana 8. Terminación del proyecto, exposición y premiación del proyecto final
+
+[Entregable 1](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable-1.-Diagrama-definitivo-de-los-modelos-multidimensionales-utilizados-en-el-proyecto-y-descripci%C3%B3n-con-la-justificaci%C3%B3n-de-los-%C3%BAltimos-ajustes-realizados.)
