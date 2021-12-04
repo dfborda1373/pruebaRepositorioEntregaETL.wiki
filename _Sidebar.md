@@ -35,3 +35,5 @@
 [Entregable 2](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable-2.-Tres-nuevos-an%C3%A1lisis-propuestos)
 
 [Entregable 3](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable-3.-Diagrama-de-arquitectura-de-componentes-del-proyecto)
+
+[Entregable 4](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/wiki/Entregable-4.-Video-para-junta-directiva)
