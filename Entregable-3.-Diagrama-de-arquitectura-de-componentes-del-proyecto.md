@@ -16,3 +16,4 @@ El proceso ETL actualmente se encuentra a demanda, sin embargo, se sugiere progr
 
 A continuación, se presenta la ETL utilizada:
 
+[Proceso ETL](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/blob/main/ETL%20-%20VF%202.0.ipynb)
