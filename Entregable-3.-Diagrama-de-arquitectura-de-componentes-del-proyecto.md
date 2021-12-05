@@ -17,3 +17,5 @@ El proceso ETL actualmente se encuentra a demanda, sin embargo, se sugiere progr
 A continuación, se presenta la ETL utilizada:
 
 [Proceso ETL](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/blob/main/ETL%20-%20VF%202.0.ipynb)
+
+Finalmente, como metodología, se propone, para la etapa final del proyecto, además de la programación de la ETL para la ejecución diaria, una sesión de entrega de análisis y generación de insigths co el equipo de negocio para que, en base a los análisis actuales (tableros de control y cubos OLAP), se puedan definir nuevos análisis y también, generar acciones específicas de manera que los análisis se transformen en acciones realizables por el equipo de negocio. Finalmente, se sugiere mantener a un miembro del equipo para que pueda dar mantenimiento a los entregables actuales y atender, en caso haya alguna incidencia. Asimismo, se sugiere una capacitación general al equipo de negocio para que ellos puedan interactuar directamente con los análisis brindados sin necesidad de tener el soporte de la consultoría.
