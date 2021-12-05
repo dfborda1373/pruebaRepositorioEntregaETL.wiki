@@ -21,3 +21,7 @@ Se puede ver el análisis en el siguiente link:
 ## Tercer análisis propuesto
 
 EL tercer análisis que se contruyó tenía como objetivo _**Comparar el comportamiento de los vuelos en un rango de fechas y para un aeropuerto seleccionado**_. Para ello, se contruyó un análisis OLAP en el cual se pudiera escoger el aeropuerto o aeropuertos deseados así como el rango de fechas donde se desea ver el número de vuelos realizados. AL tener los dos enfoques, donde puede que se esté mirando es el aeropuerto origen o por otro lado el aeropuerto destino, se tienen dos ventanas desplegables para poder contrastar los vuelos que existen de una u otra manera.
+
+En el siguiente archivo se puede ver el resultado del análisis:
+
+[AnalisisOLAP](https://github.com/dfborda1373/pruebaRepositorioEntregaETL/issues/24#issue-1071510503)
